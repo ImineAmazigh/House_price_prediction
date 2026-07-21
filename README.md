@@ -3,7 +3,7 @@
 This Jupyter notebook demonstrates a machine learning project focused on predicting houses prices using a Random Forest Regressor. The project involves data loading, extensive preprocessing (including one-hot encoding), exploratory data analysis (EDA), model training, evaluation, tuning using GridSearchCV.
 
 ## Dataset
-# [Data Set LINK in Kaggle](https://www.kaggle.com/code/mazighimine/flight-prices)
+# [Data Set LINK in Kaggle](https://www.kaggle.com/datasets/camnugent/california-housing-prices)
 The project utilizes the `housing.csv` file, which contains various features related to longitude, latitude, housing median age, total rooms, total bedrooms, population, households, median income, median house value, ocean_proximity.
 
 ## Technologies Used
